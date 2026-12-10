@@ -130,7 +130,6 @@ types or functionality) as well as individual examples.
 | `examples/providers`                           |                              | UNMAINTAINED |
 | `examples/pump-app`                            |                              | UNMAINTAINED |
 | `examples/pump-controller-app`                 |                              | UNMAINTAINED |
-| `examples/refrigerator-app`                    |                              | UNMAINTAINED |
 | `examples/resource-monitoring-app`             |                              | UNMAINTAINED |
 | `examples/smoke-co-alarm-app`                  |                              | UNMAINTAINED |
 | `examples/temperature-measurement-app`         |                              | UNMAINTAINED |

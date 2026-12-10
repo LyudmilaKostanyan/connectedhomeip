@@ -135,7 +135,6 @@ class HostApp(Enum):
     CONTACT_SENSOR = auto()
     ELECTRICAL_PROTECTION = auto()
     MICROWAVE_OVEN = auto()
-    REFRIGERATOR = auto()
     LIT_ICD = auto()
     NETWORK_MANAGER = auto()
     ENERGY_GATEWAY = auto()
@@ -228,8 +227,6 @@ class HostApp(Enum):
             return 'microwave-oven-app/linux'
         if self == HostApp.ELECTRICAL_PROTECTION:
             return 'electrical-protection-app/linux'
-        if self == HostApp.REFRIGERATOR:
-            return 'refrigerator-app/linux'
         if self == HostApp.LIT_ICD:
             return 'lit-icd-app/linux'
         if self == HostApp.NETWORK_MANAGER:
@@ -356,9 +353,6 @@ class HostApp(Enum):
         elif self == HostApp.ELECTRICAL_PROTECTION:
             yield 'chip-electrical-protection-app'
             yield 'chip-electrical-protection-app.map'
-        elif self == HostApp.REFRIGERATOR:
-            yield 'refrigerator-app'
-            yield 'refrigerator-app.map'
         elif self == HostApp.LIT_ICD:
             yield 'lit-icd-app'
             yield 'lit-icd-app.map'
